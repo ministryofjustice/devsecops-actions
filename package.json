@@ -50,7 +50,7 @@
     },
     "glob@>=9.0.0 <14.0.2": "14.0.6",
     "katex": "0.19.1",
-    "minimatch@>=7.0.0 <11.0.1": "11.0.9",
+    "minimatch@>=7.0.0 <11.0.10": "11.0.10",
     "moment": "2.31.0",
     "notifications-node-client": {
       "axios": "~1.21.1"
@@ -71,7 +71,7 @@
     "cspell": "~10.0.0",
     "jest": "^30.3.0",
     "markdownlint-cli": "~0.50.0",
-    "renovate": "~44.253.0",
+    "renovate": "~45.15.1",
     "sort-package-json": "^3.6.1",
     "ts-jest": "^29.4.9",
     "ts-node": "^10.9.2",
